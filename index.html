@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dilshan Madhuranga - IT Undergraduate & Full-Stack Developer seeking a Software / IT Internship. Eager to apply technical skills in web development, database systems, and machine learning.">
+  <meta name="keywords" content="Dilshan Madhuranga, Portfolio, IT Undergraduate, Software Engineer Internship, Sri Lanka, Rajarata University, Full-Stack Developer, Python, Java, SmartyBee">
+  <meta name="author" content="Dilshan Madhuranga">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dilshan Madhuranga | IT Undergraduate & Full-Stack Developer">
+  <meta property="og:description" content="Explore the academic projects, skills, and certifications of Dilshan Madhuranga, a final-year BSc IT student at Rajarata University of Sri Lanka seeking an IT internship.">
+  <meta property="og:image" content="assets/profile.png">
+
+  <title>Dilshan Madhuranga | IT Undergraduate & Full-Stack Developer</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Animated Background Gradient & Particles -->
+  <div class="bg-blur-container">
+    <div class="blur-blob blob-1"></div>
+    <div class="blur-blob blob-2"></div>
+    <div class="blur-blob blob-3"></div>
+  </div>
+
+  <!-- Header Section -->
+  <header id="header">
+    <div class="header-container">
+      <a href="#home" class="logo" id="header-logo">
+        <span class="logo-accent">&lt;</span>Dilshan<span class="logo-accent">.M /&gt;</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" id="desktop-nav">
+        <ul>
+          <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+          <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+          <li><a href="#education" class="nav-link" id="nav-education">Education</a></li>
+          <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+          <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+          <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle light/dark theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+        
+        <!-- Resume Download -->
+        <a href="assets/Dilshan_Madhuranga_CV.pdf" download class="btn btn-outline btn-sm desktop-only" id="cta-resume-header">
+          Download CV <i class="fa-solid fa-download"></i>
+        </a>
+        
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open navigation menu">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobile-drawer">
+    <nav class="mobile-nav-menu">
+      <ul>
+        <li><a href="#home" class="mobile-nav-link" id="mob-nav-home">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" id="mob-nav-about">About</a></li>
+        <li><a href="#education" class="mobile-nav-link" id="mob-nav-education">Education</a></li>
+        <li><a href="#projects" class="mobile-nav-link" id="mob-nav-projects">Projects</a></li>
+        <li><a href="#skills" class="mobile-nav-link" id="mob-nav-skills">Skills</a></li>
+        <li><a href="#contact" class="mobile-nav-link" id="mob-nav-contact">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="assets/Dilshan_Madhuranga_CV.pdf" download class="btn btn-outline btn-full" id="cta-resume-mobile">
+          Download CV <i class="fa-solid fa-download"></i>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="hero-greeting animate-slide-up">Hello, I am</span>
+          <h1 class="hero-title animate-slide-up" style="animation-delay: 0.1s;">
+            Dilshan Madhuranga
+          </h1>
+          <h2 class="hero-subtitle animate-slide-up" style="animation-delay: 0.2s;">
+            I am an <span id="typing-text" class="typed-accent"></span>
+          </h2>
+          <p class="hero-description animate-slide-up" style="animation-delay: 0.3s;">
+            Final-year BSc Information Technology undergraduate at Rajarata University of Sri Lanka. Eager to apply my hands-on experience in full-stack development, database systems, and computer vision to solve real-world problems in an IT/Software internship.
+          </p>
+          
+          <div class="hero-socials animate-slide-up" style="animation-delay: 0.35s; margin-bottom: 30px; display: flex; gap: 16px;">
+            <a href="https://github.com/DilshanMadhuranga" target="_blank" class="icon-btn" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/dilshanmadhuranga" target="_blank" class="icon-btn" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:v.dilshan.roche@gmail.com" class="icon-btn" aria-label="Email Address"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+94771863558" class="icon-btn" aria-label="Phone Number"><i class="fa-solid fa-phone"></i></a>
+          </div>
+          
+          <div class="hero-buttons animate-slide-up" style="animation-delay: 0.4s;">
+            <a href="#projects" class="btn btn-primary" id="hero-cta-work">
+              View My Work <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="mailto:v.dilshan.roche@gmail.com?subject=Internship Opportunity" class="btn btn-outline" id="hero-cta-contact">
+              Hire Me
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-visual animate-fade-in">
+          <div class="hero-image-wrapper">
+            <div class="hero-image-border"></div>
+            <img src="assets/profile.png" alt="Dilshan Madhuranga Profile Photo" class="hero-profile-img">
+          </div>
+        </div>
+      </div>
+      
+      <!-- Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+        <span class="mouse">
+          <span class="wheel"></span>
+        </span>
+        <span class="arrow-down"></span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Bridging Code & Design for Real-World Impact</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-info">
+            <h3>Career Objective & Drive</h3>
+            <p>
+              I am a motivated final-year BSc Information Technology student at Rajarata University of Sri Lanka with hands-on experience in full-stack development, database management, and agile team collaboration. 
+            </p>
+            <p>
+              My passion lies in crafting user-centered interfaces and implementing intelligent backend services. Whether training deep neural networks for computer vision applications like handwriting recognition or structuring relational databases, I focus on performance, usability, and clean architecture. I am eager to apply my technical skills in a challenging IT/Software internship.
+            </p>
+
+            <div class="about-stats-grid">
+              <div class="stat-card">
+                <span class="stat-num">3+</span>
+                <span class="stat-label">Years Academics</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">5+</span>
+                <span class="stat-label">Projects Shipped</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">100%</span>
+                <span class="stat-label">Commitment</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-quick-cards">
+            <div class="info-card">
+              <div class="info-card-icon">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <div class="info-card-content">
+                <h4>Full-Stack Development</h4>
+                <p>Building responsive web layouts with HTML/CSS/JS and implementing backend logic in Python, PHP, and C++.</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card-icon">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <div class="info-card-content">
+                <h4>AI & Computer Vision</h4>
+                <p>Training Convolutional Neural Networks (CNNs) for real-time handwriting, gesture, and air-writing recognition.</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card-icon">
+                <i class="fa-solid fa-people-group"></i>
+              </div>
+              <div class="info-card-content">
+                <h4>Agile Teamwork</h4>
+                <p>Collaborating under Scrum frameworks, utilizing Git/GitHub version control, OOP design, and structured problem-solving.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="experience-section section-padding bg-section-alt">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Academic Timeline</span>
+          <h2 class="section-title">Education & Background</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2023 - May 2026</div>
+            <div class="timeline-content card-glass">
+              <span class="timeline-role">BSc Information Technology</span>
+              <span class="timeline-company">Rajarata University of Sri Lanka</span>
+              <p>
+                Acquiring deep knowledge in software engineering lifecycle, agile practices, full-stack application architectures, and computer vision technologies. Building core systems and collaborative academic projects.
+              </p>
+              <div class="timeline-tags">
+                <span class="tag">Data Structures & Algorithms</span>
+                <span class="tag">Database Systems</span>
+                <span class="tag">Software Engineering</span>
+                <span class="tag">Web Application Development</span>
+                <span class="tag">Computer Networks</span>
+                <span class="tag">Operating Systems</span>
+                <span class="tag">Cybersecurity Fundamentals</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2020</div>
+            <div class="timeline-content card-glass">
+              <span class="timeline-role">G.C.E. Advanced Level (Engineering Technology)</span>
+              <span class="timeline-company">Ananda Sastralaya Mathugama</span>
+              <p>
+                Successfully completed secondary school curriculum with a focus on engineering systems, computer concepts, and technological frameworks. Obtained 1 B & 2C passes (Z-Score: 1.0598).
+              </p>
+              <div class="timeline-tags">
+                <span class="tag">Engineering Technology</span>
+                <span class="tag">Science for Technology</span>
+                <span class="tag">Information Technology</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">My Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Filter Navigation -->
+        <div class="projects-filter">
+          <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+          <button class="filter-btn" data-filter="web" id="filter-web">Web Apps</button>
+          <button class="filter-btn" data-filter="ai-ml" id="filter-aiml">Python & AI</button>
+          <button class="filter-btn" data-filter="mobile" id="filter-mobile">Mobile Apps</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project Card 1 (SmartyBee) -->
+          <div class="project-card card-glass" data-category="ai-ml">
+            <div class="project-img-wrapper">
+              <img src="assets/project1.png" alt="SmartyBee Air-Writing Application Mockup">
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://github.com/DilshanMadhuranga" target="_blank" class="icon-link" aria-label="View Project on GitHub"><i class="fa-brands fa-github"></i></a>
+                  <a href="mailto:v.dilshan.roche@gmail.com?subject=Inquiry about SmartyBee" class="icon-link" aria-label="Inquire about Project"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-category">Python & Computer Vision</span>
+              <h3>SmartyBee - Air-Writing App</h3>
+              <p>A gamified educational application for children to learn writing using machine learning and hand tracking. Features real-time CNN model execution, JWT authentication, and role management.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">CNN / TensorFlow</span>
+                <span class="tech-tag">OpenCV</span>
+                <span class="tech-tag">HTML/CSS/JS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2 (CodeCure) -->
+          <div class="project-card card-glass" data-category="mobile">
+            <div class="project-img-wrapper">
+              <img src="assets/project2.png" alt="CodeCure Medicine Reminder Mockup">
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://github.com/DilshanMadhuranga" target="_blank" class="icon-link" aria-label="View Project on GitHub"><i class="fa-brands fa-github"></i></a>
+                  <a href="mailto:v.dilshan.roche@gmail.com?subject=Inquiry about CodeCure" class="icon-link" aria-label="Inquire about Project"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-category">Mobile Application</span>
+              <h3>CodeCure - Medicine Reminder</h3>
+              <p>A user-friendly medicine scheduler app designed to help users track medication, set customizable alert notifications, and view upcoming schedules.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Android SDK</span>
+                <span class="tech-tag">SQLite</span>
+                <span class="tech-tag">Notification Mgr</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3 (UniScholars) -->
+          <div class="project-card card-glass" data-category="web">
+            <div class="project-img-wrapper">
+              <img src="assets/project3.png" alt="UniScholars System Mockup">
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://github.com/DilshanMadhuranga" target="_blank" class="icon-link" aria-label="View Project on GitHub"><i class="fa-brands fa-github"></i></a>
+                  <a href="mailto:v.dilshan.roche@gmail.com?subject=Inquiry about Student Management" class="icon-link" aria-label="Inquire about Project"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-category">Web Application & Database</span>
+              <h3>UniScholars Portal</h3>
+              <p>A normalized database-backed web portal for university administration. Features secure login, student records querying, and course scheduling functionality.</p>
+              <div class="project-tech">
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">HTML5 / CSS3</span>
+                <span class="tech-tag">OOP / Security</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding bg-section-alt">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Proficiency</span>
+          <h2 class="section-title">Technical Expertise</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Category 1 -->
+          <div class="skills-category-card card-glass">
+            <h3>Programming Languages</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>HTML5, CSS3 & JavaScript (ES6+)</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar-progress" style="width: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Python & C++</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar-progress" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>PHP & C Programming</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar-progress" style="width: 80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category 2 -->
+          <div class="skills-category-card card-glass">
+            <h3>Databases & Architecture</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>MySQL & SQLite Databases</span>
+                  <span>88%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar-progress" style="width: 88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>SQL & Relational Schemas</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar-progress" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Object-Oriented Programming (OOP)</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar-progress" style="width: 85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category 3 -->
+          <div class="skills-category-card card-glass">
+            <h3>Tools & Methodologies</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Git, GitHub & VS Code</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar-progress" style="width: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Agile / Scrum Framework</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar-progress" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>UI Design (Figma & Canva)</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar-progress" style="width: 80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Activities Section -->
+    <section id="certifications" class="certifications-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Credentials & Involvement</span>
+          <h2 class="section-title">Certifications & Activities</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="about-grid">
+          <!-- Certifications List -->
+          <div class="certifications-list-wrapper">
+            <h3>Professional Certifications</h3>
+            <div class="about-quick-cards" style="margin-top: 24px;">
+              <div class="info-card">
+                <div class="info-card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div class="info-card-content">
+                  <h4>AI/ML Engineer - Stage 1</h4>
+                  <p>SLIIT (Sri Lanka Institute of Information Technology)</p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="info-card-icon"><i class="fa-solid fa-certificate"></i></div>
+                <div class="info-card-content">
+                  <h4>C++ Certification Course</h4>
+                  <p>Udemy Online Academy</p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="info-card-icon"><i class="fa-solid fa-users-gear"></i></div>
+                <div class="info-card-content">
+                  <h4>Agile Scrum Master</h4>
+                  <p>Scrum Methodology & Project Coordination</p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="info-card-icon"><i class="fa-solid fa-palette"></i></div>
+                <div class="info-card-content">
+                  <h4>Desktop Publishing & Graphic Designing</h4>
+                  <p>Infobit Lanka Computer School</p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="info-card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <div class="info-card-content">
+                  <h4>Foundation Course in ICT</h4>
+                  <p>Infobit Lanka Computer School</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Activities and Languages -->
+          <div class="activities-wrapper">
+            <h3>Extracurriculars & Languages</h3>
+            
+            <!-- Extracurricular Card -->
+            <div class="card-glass" style="padding: 30px; margin-top: 24px; margin-bottom: 24px;">
+              <h4 style="margin-bottom: 16px; display: flex; align-items: center; gap: 10px;"><i class="fa-solid fa-users text-accent" style="color: var(--color-primary);"></i> Extracurricular Activities</h4>
+              <ul class="activities-list" style="display: flex; flex-direction: column; gap: 16px;">
+                <li style="border-left: 3px solid var(--color-primary); padding-left: 12px;">
+                  <span style="font-weight: 700; display: block;">IEEE Student Branch Member</span>
+                  <span style="font-size: 14px; color: var(--color-text-muted);">Rajarata University of Sri Lanka (2024 - Present)</span>
+                </li>
+                <li style="border-left: 3px solid var(--color-secondary); padding-left: 12px;">
+                  <span style="font-weight: 700; display: block;">Hiking Club Member</span>
+                  <span style="font-size: 14px; color: var(--color-text-muted);">Rajarata University of Sri Lanka (2024 - Present)</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Languages Card -->
+            <div class="card-glass" style="padding: 30px;">
+              <h4 style="margin-bottom: 16px; display: flex; align-items: center; gap: 10px;"><i class="fa-solid fa-language text-accent" style="color: var(--color-secondary);"></i> Language Proficiency</h4>
+              <div class="language-badges" style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px;">
+                <span class="tag" style="padding: 8px 16px; border-radius: var(--border-radius-sm); font-weight: 600; background: rgba(var(--color-primary-rgb), 0.1); border: 1px solid var(--color-primary); color: var(--color-text);">English (Professional)</span>
+                <span class="tag" style="padding: 8px 16px; border-radius: var(--border-radius-sm); font-weight: 600; background: rgba(var(--color-secondary-rgb), 0.1); border: 1px solid var(--color-secondary); color: var(--color-text);">Sinhala (Native)</span>
+                <span class="tag" style="padding: 8px 16px; border-radius: var(--border-radius-sm); font-weight: 600; background: rgba(var(--color-primary-rgb), 0.1); border: 1px solid var(--color-primary); color: var(--color-text);">Tamil (Native)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info-wrapper">
+            <h3>Let's build something great together</h3>
+            <p>
+              I am actively seeking Software Engineering / IT Internship opportunities. Whether you have an opening in full-stack development, database engineering, or AI systems, or just want to connect, feel free to reach out!
+            </p>
+
+            <div class="contact-details">
+              <div class="detail-item">
+                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="detail-content">
+                  <span>Email me</span>
+                  <a href="mailto:v.dilshan.roche@gmail.com">v.dilshan.roche@gmail.com</a>
+                </div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="detail-content">
+                  <span>Call me</span>
+                  <a href="tel:+94771863558">+94 77 186 3558</a>
+                </div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="detail-content">
+                  <span>Location</span>
+                  <span>Kalutara, Sri Lanka</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="social-links-container">
+              <a href="https://linkedin.com/in/dilshanmadhuranga" target="_blank" class="social-btn" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://github.com/DilshanMadhuranga" target="_blank" class="social-btn" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+              <a href="mailto:v.dilshan.roche@gmail.com" class="social-btn" aria-label="Email Address"><i class="fa-solid fa-envelope"></i></a>
+              <a href="tel:+94771863558" class="social-btn" aria-label="Phone Number"><i class="fa-solid fa-phone"></i></a>
+            </div>
+          </div>
+
+          <!-- Contact Form Card -->
+          <div class="contact-form-card card-glass">
+            <form id="portfolio-contact-form" novalidate>
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                <span class="error-message" id="name-error">Please enter your name</span>
+              </div>
+              
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                <span class="error-message" id="email-error">Please enter a valid email address</span>
+              </div>
+              
+              <div class="form-group">
+                <label for="contact-message">Your Message</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Hi Dilshan, I'd love to chat about a software/IT internship opportunity..." required></textarea>
+                <span class="error-message" id="message-error">Please enter a message</span>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+                Send Message <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <p class="copyright">&copy; 2026 Dilshan Madhuranga. All rights reserved.</p>
+      
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      
+      <button id="back-to-top" class="icon-btn" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Toast Notification System -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
